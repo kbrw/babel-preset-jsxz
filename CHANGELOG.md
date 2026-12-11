@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Changed
+
+- **Breaking**: the preset now needs Babel 7. It takes `@kbrw/babel-plugin-transform-jsxz` 2, the port of
+  the plugin to Babel 7, which drops the Babel 6 packages and their advisories (`babel-traverse` 6 has a
+  critical one, GHSA-67hx-6x53-jw92). The generated code is unchanged; see the plugin's changelog.
+
 ## [1.1.3] - 2023-06-15
 
 ### Changed
