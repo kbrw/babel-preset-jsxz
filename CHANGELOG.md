@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [Unreleased]
+## [2.0.0] - 2026-12-11
 
 ### Changed
 
@@ -29,7 +29,8 @@ All notable changes to this project will be documented in this file.
 Changelog format inspired by [keep-a-changelog]
 
 [keep-a-changelog]: https://github.com/olivierlacan/keep-a-changelog
-[unreleased]: https://github.com/kbrw/babel-preset-jsxz/compare/v1.1.3...HEAD
+[unreleased]: https://github.com/kbrw/babel-preset-jsxz/compare/v2.0.0...HEAD
+[2.0.0]: https://github.com/kbrw/babel-preset-jsxz/compare/v1.1.3...v2.0.0
 [1.1.3]: https://github.com/kbrw/babel-preset-jsxz/compare/v1.1.2...v1.1.3
 [1.1.1]: https://github.com/kbrw/babel-preset-jsxz/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/kbrw/babel-preset-jsxz/compare/v1.0.2...v1.1.0
